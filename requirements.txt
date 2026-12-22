@@ -1,3 +1,5 @@
 mcp>=2,<3
 groq
 openpyxl
+streamlit>=1.50
+pandas
